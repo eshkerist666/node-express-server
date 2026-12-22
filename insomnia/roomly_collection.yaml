@@ -1,0 +1,604 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Roomly
+meta:
+  id: wrk_4cf1b571fe814e10a1e01f735478fb59
+  created: 1795611351082
+  modified: 1795697255066
+  description: ""
+collection:
+  - name: users
+    meta:
+      id: fld_466baa86e2244643b0c7aa66a6f7b675
+      created: 1795788894295
+      modified: 1795788894295
+      sortKey: -1795788894295
+      description: ""
+    children:
+      - url: "{{ _.base_url }}/api/users"
+        name: Get Users
+        meta:
+          id: req_b82ee1f8abf24d46aece5cdd52a754d0
+          created: 1795611351214
+          modified: 1797945452092
+          isPrivate: false
+          description: ""
+          sortKey: -1795788897729
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/users"
+        name: Create User
+        meta:
+          id: req_0a5c8226675746859851ef9b5f0b7670
+          created: 1795790308155
+          modified: 1797945461453
+          isPrivate: false
+          description: ""
+          sortKey: -1795788897629
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"username": "daun34",
+            	"email": "daun34@gmail.daun",
+            	"password": "testtest"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/users/:id"
+        name: Get User By Id
+        meta:
+          id: req_7e87a3228a0e4520b720d70bdb88407a
+          created: 1796134498060
+          modified: 1797945457080
+          isPrivate: false
+          description: ""
+          sortKey: -1795788897679
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "9999"
+      - url: "{{ _.base_url }}/api/users/:id"
+        name: Delete User
+        meta:
+          id: req_861a56b57a50414a991b94cbb0d61183
+          created: 1796138479878
+          modified: 1797945467694
+          isPrivate: false
+          description: ""
+          sortKey: -1795788897529
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: gsfdgdfs
+      - url: "{{ _.base_url }}/api/users/:id"
+        name: Update User
+        meta:
+          id: req_4189d92e358f4e7b9a0875b25f7df546
+          created: 1796398205276
+          modified: 1797945464928
+          isPrivate: false
+          description: ""
+          sortKey: -1795788897579
+        method: PATCH
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"username": "daun3",
+            	"email": "daun3@gmail.daun"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "4324"
+  - name: equipment
+    meta:
+      id: fld_bcc608a14cfc48d1a5f4550c6cd461e2
+      created: 1796571291586
+      modified: 1796571295901
+      sortKey: -1795788894195
+      description: ""
+    children:
+      - url: "{{ _.base_url }}/api/equipment"
+        name: Get All Equipment
+        meta:
+          id: req_07e3caeb331d46f691a6f197bdef720d
+          created: 1796571301249
+          modified: 1797945472052
+          isPrivate: false
+          description: ""
+          sortKey: -1796571301249
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/equipment/:id"
+        name: Get Equipment By Id
+        meta:
+          id: req_f38bf0e3113846f48f26e741fd708a52
+          created: 1796571607039
+          modified: 1797945474713
+          isPrivate: false
+          description: ""
+          sortKey: -1796571301149
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "232"
+      - url: "{{ _.base_url }}/api/equipment"
+        name: Create Equipment
+        meta:
+          id: req_b11a1c99adcb4d59be3889fd586c687f
+          created: 1796572092062
+          modified: 1797945477420
+          isPrivate: false
+          description: ""
+          sortKey: -1796571301049
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "Projector"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/equipment/:id"
+        name: Update Equipment
+        meta:
+          id: req_322048f3361a4907a2722e96bff04f1b
+          created: 1796572361652
+          modified: 1797945480465
+          isPrivate: false
+          description: ""
+          sortKey: -1796571300949
+        method: PATCH
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "123"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "9"
+      - url: "{{ _.base_url }}/api/equipment/:id"
+        name: Delete Equipment
+        meta:
+          id: req_d20ce9b0147841eca62aca3b6615e798
+          created: 1796572721297
+          modified: 1797945483193
+          isPrivate: false
+          description: ""
+          sortKey: -1796571300849
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "8"
+  - name: rooms
+    meta:
+      id: fld_5822e167197b48cdbbc01f6a43004113
+      created: 1797425920158
+      modified: 1797695658853
+      sortKey: -1795788894095
+      description: ""
+    children:
+      - url: "{{ _.base_url }}/api/rooms"
+        name: Get Rooms
+        meta:
+          id: req_8331496369a04a78b569bbdb306544c0
+          created: 1797425934748
+          modified: 1797945340319
+          isPrivate: false
+          description: ""
+          sortKey: -1797425934748
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/rooms/:id"
+        name: Get Room By Id
+        meta:
+          id: req_03f65cdcdc20465ca119448ea4d904da
+          created: 1797426091565
+          modified: 1797945427546
+          isPrivate: false
+          description: ""
+          sortKey: -1797425934648
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "1"
+      - url: "{{ _.base_url }}/api/rooms"
+        name: Create Room
+        meta:
+          id: req_573c841a75c7474d8084317647d71758
+          created: 1797426165927
+          modified: 1797945434626
+          isPrivate: false
+          description: ""
+          sortKey: -1797425934548
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "testRoom",
+            	"capacity": 1,
+            	"description": ""
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/rooms/:id"
+        name: Update Room
+        meta:
+          id: req_960c53b5787a430cb5c42644a44a8b3c
+          created: 1797426331250
+          modified: 1797945440068
+          isPrivate: false
+          description: ""
+          sortKey: -1797425934448
+        method: PATCH
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"name": "updated",
+            	"capacity": 42
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: asd
+      - url: "{{ _.base_url }}/api/rooms/:id"
+        name: Delete Room
+        meta:
+          id: req_e2201910ef2d4ac7a11c19a47933d293
+          created: 1797426580511
+          modified: 1797945442627
+          isPrivate: false
+          description: ""
+          sortKey: -1797425934348
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "6"
+      - url: "{{ _.base_url }}/api/rooms/:id/equipment"
+        name: Get Room Equipment
+        meta:
+          id: req_17bd85f1f55f4ee0b918c99c26fde392
+          created: 1797694515308
+          modified: 1797945431524
+          isPrivate: false
+          description: ""
+          sortKey: -1797425934598
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "4"
+      - url: "{{ _.base_url }}/api/rooms/:room_id/equipment"
+        name: Add Room Equipment
+        meta:
+          id: req_607dce80ecd2431fb99851135cd0a7ae
+          created: 1797695661257
+          modified: 1797945437180
+          isPrivate: false
+          description: ""
+          sortKey: -1797425934498
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"equipment_id": 2
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: room_id
+            value: "2"
+      - url: "{{ _.base_url }}/api/rooms/:id/equipment/:equipment_id"
+        name: Remove Room Equipment
+        meta:
+          id: req_85b9d8aaeaa048a9837ed1b72e951dee
+          created: 1797696477096
+          modified: 1797945446093
+          isPrivate: false
+          description: ""
+          sortKey: -1797425934248
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "2"
+          - name: equipment_id
+            value: "4"
+  - name: booking
+    meta:
+      id: fld_d6daa71d82e44020b21b9323a70f3a51
+      created: 1797608179416
+      modified: 1797608183944
+      sortKey: -1795788893995
+      description: ""
+    children:
+      - url: "{{ _.base_url }}/api/bookings"
+        name: Get Bookings
+        meta:
+          id: req_268088fc83de4cce9497851f8822c85d
+          created: 1797608188702
+          modified: 1797945514490
+          isPrivate: false
+          description: ""
+          sortKey: -1797608188702
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/bookings/:id"
+        name: Get Booking By Id
+        meta:
+          id: req_8bb965c2779e45e3bf9b6d46276c0087
+          created: 1797608237332
+          modified: 1797945502450
+          isPrivate: false
+          description: ""
+          sortKey: -1797608188602
+        method: GET
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: ""
+      - url: "{{ _.base_url }}/api/bookings"
+        name: Create Booking
+        meta:
+          id: req_e5f5ecd571144056a59c613002f076c1
+          created: 1797608341183
+          modified: 1797945506030
+          isPrivate: false
+          description: ""
+          sortKey: -1797608188502
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"user_id": 2,
+            	"room_id": 1,
+            	"start_time": "2026-12-20T10:00:00.000Z",
+              "end_time": "2026-11-20T12:00:00.000Z"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: "{{ _.base_url }}/api/bookings/:id"
+        name: Update Booking
+        meta:
+          id: req_2e6d480b6bc048e5a9c7d9dea01ee3e4
+          created: 1797608604969
+          modified: 1797945509144
+          isPrivate: false
+          description: ""
+          sortKey: -1797608188402
+        method: PATCH
+        body:
+          mimeType: application/json
+          text: "{}"
+        headers:
+          - name: Content-Type
+            value: application/json
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "3"
+      - url: "{{ _.base_url }}/api/bookings/:id"
+        name: Delete Booking
+        meta:
+          id: req_ca9f4cb519f344db9cb7abd7ea8f756a
+          created: 1797608892695
+          modified: 1797945512462
+          isPrivate: false
+          description: ""
+          sortKey: -1797608188302
+        method: DELETE
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+        pathParameters:
+          - name: id
+            value: "3"
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_02e673b40a9e20fd096abdf17f881726a9138218
+    created: 1795611351085
+    modified: 1795611351085
+environments:
+  name: Base Environment
+  meta:
+    id: env_02e673b40a9e20fd096abdf17f881726a9138218
+    created: 1795611351084
+    modified: 1797945399965
+    isPrivate: false
+  data:
+    base_url: http://localhost:8000
