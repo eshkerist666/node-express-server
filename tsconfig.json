@@ -1,0 +1,22 @@
+{
+    "compilerOptions": {
+        "rootDir": "./",
+        "outDir": "./dist",
+
+        "module": "CommonJS",
+        "moduleResolution": "Bundler",
+        "target": "ES2022",
+
+        "types": ["node", "jest"],
+
+        "strict": true,
+        "skipLibCheck": true,
+        "esModuleInterop": true,
+
+        "paths": {
+            "@/*": ["./src/*"]
+        }
+    },
+    "include": ["src/**/*.ts", "src/config/database.ts", "tests/**/*.test.ts"],
+    "exclude": ["node_modules", "dist"]
+}
