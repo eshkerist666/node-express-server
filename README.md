@@ -13,19 +13,19 @@
 
 Налаштування змінних середовища
 Створіть файл .env у кореневому каталозі проєкту для основної бази даних:
-  PORT=3000
-  DB_HOST=localhost
-  DB_PORT=5432
-  DB_NAME=roomly
-  DB_USER=postgres
-  DB_PASSWORD=your_password
+  PORT=3000;
+  DB_HOST=localhost;
+  DB_PORT=5432;
+  DB_NAME=roomly;
+  DB_USER=postgres;
+  DB_PASSWORD=your_password;
 Створіть файл .env.test для тестової бази даних:
-  PORT=3001
-  DB_HOST=localhost
-  DB_PORT=5432
-  DB_NAME=roomly_test
-  DB_USER=postgres
-  DB_PASSWORD=your_password
+  PORT=3001;
+  DB_HOST=localhost;
+  DB_PORT=5432;
+  DB_NAME=roomly_test;
+  DB_USER=postgres;
+  DB_PASSWORD=your_password;
 
 Запуск застосунку
 Запуск у режимі розробки:
