@@ -31,11 +31,7 @@
   DB_PASSWORD=your_password
 ```
 Запуск застосунку
-Запуск у режимі розробки:
-  npm run dev
-Компіляція TypeScript:
-  npm run build
-Запуск скомпільованого застосунку:
-  npm start
-Запуск тестів:
-  npm run test
+- Запуск у режимі розробки: npm run dev
+- Компіляція TypeScript: npm run build
+- Запуск скомпільованого застосунку: npm start
+- Запуск тестів: npm run test
